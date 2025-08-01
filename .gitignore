@@ -1,0 +1,17 @@
+# Python / Venv
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets - DO NOT UPLOAD YOUR API KEYS
+.env
+
+# Node / React
+/frontend/node_modules
+/frontend/build
+.pnp
+.pnp.js
+
+# IDE / OS specific
+.vscode/
+.DS_Store
